@@ -1,5 +1,5 @@
 {% set name = "pyxlsb" %}
-{% set version = "1.0.10" %}
+{% set version = "1.0.11" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/pyxlsb-{{ version }}.tar.gz
-  sha256: 8062d1ea8626d3f1980e8b1cfe91a4483747449242ecb61013bc2df85435f685
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyxlsb-{{ version }}.tar.gz
+  sha256: e4779ac7f5bb91593d5f8ba4d59a32cbaffbbb9ed550360d9b9bce41eb955583
 
 build:
   number: 0
