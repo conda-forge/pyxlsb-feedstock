@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.10"
+  version: "1.0.11"
 
 package:
   name: pyxlsb
@@ -10,12 +10,12 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyxlsb/pyxlsb-${{ version }}.tar.gz
-  sha256: 8062d1ea8626d3f1980e8b1cfe91a4483747449242ecb61013bc2df85435f685
+  sha256: e4779ac7f5bb91593d5f8ba4d59a32cbaffbbb9ed550360d9b9bce41eb955583
 
 build:
-  number: 1
+  number: 0
   noarch: python
-  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  script: ${{ PYTHON }} -m pip install . -vv
 
 requirements:
   host:
