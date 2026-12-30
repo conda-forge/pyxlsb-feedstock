@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
+schema_version: 1
+
+context:
+  version: "1.0.11"
+
+package:
+  name: pyxlsb
+  version: ${{ version }}
+
+source:
+  url: https://pypi.org/packages/source/p/pyxlsb/pyxlsb-${{ version }}.tar.gz
+  sha256: e4779ac7f5bb91593d5f8ba4d59a32cbaffbbb9ed550360d9b9bce41eb955583
+
+build:
+  number: 0
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools
+  run:
+    - python >=${{ python_min }}
+
+tests:
+  - python:
+      imports:
+        - pyxlsb
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://github.com/willtrnr/pyxlsb
+  summary: Excel 2007-2010 Binary Workbook (xlsb) parser
+  license: LGPL-3.0-or-later
+  license_file:
+    - COPYING
+    - COPYING.LESSER
+
+extra:
+  recipe-maintainers:
+    - cdesouza21
